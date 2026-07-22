@@ -1,0 +1,8 @@
+{
+  "cancel_hint": "Drücke ESC zum Abbrechen",
+  "cancel_progress": "Vorgang abbrechen",
+  "working": "Arbeiten..",
+  "eating": "Essen..",
+  "drinking": "Trinken..",
+  "using": "%s wird benutzt.."
+}

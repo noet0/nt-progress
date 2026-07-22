@@ -1,0 +1,8 @@
+{
+  "cancel_hint": "Press ESC to cancel",
+  "cancel_progress": "Cancel Progress",
+  "working": "Working..",
+  "eating": "Eating..",
+  "drinking": "Drinking..",
+  "using": "Using %s.."
+}

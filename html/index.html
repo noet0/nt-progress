@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nt-progress</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Progress Bar Container -->
+    <div id="progress-wrapper" class="hidden">
+        <div id="progress-container">
+            <!-- Header (Label on the left, Percentage on the right) -->
+            <div id="progress-header">
+                <div id="progress-label"></div>
+                <div id="progress-percentage">0%</div>
+            </div>
+
+            <!-- Bar Track -->
+            <div id="progress-track">
+                <!-- Segments Container (slanted segments will be appended here dynamically) -->
+                <div id="progress-segments"></div>
+
+                <!-- Reflection/Glow underneath the active segments -->
+                <div id="progress-reflection"></div>
+            </div>
+
+            <!-- Cancel hint -->
+            <div id="cancel-hint" class="hidden">
+                <span class="cancel-key">ESC</span> İptal
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

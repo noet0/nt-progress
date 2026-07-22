@@ -1,0 +1,8 @@
+{
+  "cancel_hint": "İptal etmek için ESC basın",
+  "cancel_progress": "İşlemi İptal Et",
+  "working": "İş yapılıyor..",
+  "eating": "Yemek yeniyor..",
+  "drinking": "Su içiliyor..",
+  "using": "%s Kullanılıyor.."
+}
